@@ -16,9 +16,9 @@
    - Final Project
 
 ## Reference Books
-- [📚 Advanced Engineering Mathematics - Erwin Kreyszig](Books/AdvancedEngineeringMathematics.pdf)
-- [📚 Calculus (8th Edition) - James Stewart](Books/Calculus%20-%20James%20Stewart%20-%208th.pdf)
-- [📚 Calculus Early Transcendentals (10th Edition)](Books/Calculus%20Early%20Transcendentals%2C%2010th%20Edition%20%28%20PDFDrive%20%29.pdf)
+- [📚 Advanced Engineering Mathematics - Erwin Kreyszig](https://lib.zu.edu.pk/ebookdata/Engineering/Energy%20System/Advanced%20engineering%20mathematics%20by%20Kreyszig%20E.pdf)
+- [📚 Calculus (8th Edition) - James Stewart](https://mrce.in/ebooks/Maths-Calculus%20Early%20Transcendentals%20Metric%20Version%208th%20Ed.pdf)
+- [📚 Calculus Early Transcendentals (10th Edition)](https://bgdcollege.in/uploads/357calculus-early-transcendentals-10th-ed-howard-anton-iril-bivens-stephen-davis-ebook.pdf)
 
 ## Course Materials
 [📄 Open Day 1 PDF](pdf/Day_1.pdf)
