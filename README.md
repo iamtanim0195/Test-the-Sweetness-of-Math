@@ -22,3 +22,4 @@
 
 ## Course Materials
 [📄 Open Day 1 PDF](pdf/Day_1.pdf)
+[Task 1](Task\task_1.md)
